@@ -108,19 +108,32 @@ The following functionalities were tested:
 
 
 
-\## 7. CodeZero Usage
+## 7. Code0 AI Development Experience
 
-Add 3–5 genuine examples of questions asked using CodeZero, along with screenshots.
+Code0 VS Code Extension was used as an AI development assistant during the development of TaskFlow.
 
+### 1. Understanding Project Structure
+- **Task:** Understand the frontend and backend folder structure.
+- **How Code0 Helped:** Explained the purpose of files such as `server.js`, `routes/tasks.js`, `models/Task.js` and `App.jsx`.
+- **Independent Verification:** Checked the actual files and folder structure in VS Code.
+- **Outcome:** Understood how the application is organized.
 
+### 2. Understanding Backend APIs
+- **Task:** Understand how the task APIs work.
+- **How Code0 Helped:** Explained Express routes and how the application handles task operations.
+- **Independent Verification:** Reviewed the backend route files and tested the application features.
+- **Outcome:** Better understanding of API request handling.
 
-\## 8. Conclusion
+### 3. Understanding MongoDB Integration
+- **Task:** Understand the database connection and task model.
+- **How Code0 Helped:** Explained the MongoDB connection and Mongoose model structure.
+- **Independent Verification:** Checked the database configuration and task model files.
+- **Outcome:** Understood how task data is stored and managed.
 
-TaskFlow provides a simple way to manage daily tasks. This project helped in understanding full-stack development, REST APIs, database integration, React components and version control.
+### 4. Running the Application
+- **Task:** Understand how to start the frontend and backend.
+- **How Code0 Helped:** Provided guidance for running both applications in separate terminals.
+- **Independent Verification:** Ran the backend and frontend locally.
+- **Outcome:** Successfully ran TaskFlow in the browser.
 
-
-
-\## Author
-
-Vaishnavi Bodakhe
-
+**AI Usage Note:** Code0 was used as a development assistance tool for understanding the project and its implementation. The application was run and its major features were tested independently.

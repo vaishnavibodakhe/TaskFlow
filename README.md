@@ -1,236 +1,160 @@
-\# TaskFlow – Smart Task Management System
+# TaskFlow – Smart Task Management System
 
+## Project Overview
 
+TaskFlow is a full-stack MERN application designed to help users manage their daily tasks efficiently. It provides a simple dashboard where users can create, update, delete, search, and filter tasks.
 
-\## Project Overview
+## Features
 
-TaskFlow is a full-stack MERN application designed to manage daily tasks efficiently. Users can create, update, delete, search and filter tasks through a simple dashboard.
+- Dashboard displaying task statistics.
+- Add new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Search tasks by title.
+- Filter tasks by status.
+- Set task priority (Low, Medium, High).
+- Set due dates.
+- Track task status (Pending, In Progress, Completed).
 
-
-
-\## Features
-
-\- Dashboard displaying task statistics.
-
-\- Add new tasks.
-
-\- Edit existing tasks.
-
-\- Delete tasks.
-
-\- Search tasks by title.
-
-\- Filter tasks by status.
-
-\- Set task priority (Low, Medium, High).
-
-\- Set due dates.
-
-\- Track task status (Pending, In Progress, Completed).
-
-
-
-\## Technology Stack
-
-
+## Technology Stack
 
 | Technology | Purpose |
-
 |---|---|
-
 | MongoDB | Database |
-
 | Express.js | Backend framework |
-
 | React.js | Frontend framework |
-
 | Node.js | JavaScript runtime |
-
 | Mongoose | MongoDB integration |
-
 | Vite | Frontend development tool |
-
 | Axios | API communication |
+| Git & GitHub | Version control |
 
-| Git \& GitHub | Version control |
+## Application Architecture
 
+TaskFlow follows a client-server architecture.
 
+1. **Frontend:** React.js provides the user interface and uses Axios to communicate with the backend.
+2. **Backend:** Node.js and Express.js handle API requests and application logic.
+3. **Database:** MongoDB stores task information, with Mongoose managing database operations.
 
-\## Project Structure
-
-
+## Project Structure
 
 ```text
-
 TaskFlow/
-
 ├── backend/
-
 │   ├── models/
-
 │   ├── routes/
-
 │   ├── server.js
-
 │   └── package.json
-
-│
-
 ├── frontend/
-
 │   ├── public/
-
 │   ├── src/
-
 │   │   ├── App.jsx
-
 │   │   ├── App.css
-
 │   │   └── main.jsx
-
 │   └── package.json
-
-│
-
-└── README.md
-
+├── .gitignore
+├── README.md
+└── RESEARCH.md
 ```
 
+## Installation and Setup
 
-
-\## Installation and Setup
-
-
-
-\### 1. Clone the Repository
-
-
+### 1. Clone the Repository
 
 ```bash
-
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
+git clone https://github.com/vaishnavibodakhe/TaskFlow.git
 cd TaskFlow
-
 ```
 
-
-
-\### 2. Backend Setup
-
-
+### 2. Backend Setup
 
 ```bash
-
 cd backend
-
 npm install
-
 ```
-
-
 
 Create a `.env` file inside the backend folder:
 
-
-
 ```env
-
 PORT=5000
-
-MONGO\_URI=your\_mongodb\_connection\_string
-
+MONGO_URI=your_mongodb_connection_string
 ```
-
-
 
 Start the backend:
 
-
-
 ```bash
-
 npm run dev
-
 ```
 
-
-
-\### 3. Frontend Setup
-
-
+### 3. Frontend Setup
 
 Open another terminal:
 
-
-
 ```bash
-
 cd frontend
-
 npm install
-
 npm run dev
-
 ```
 
-
-
-Open the application:
-
-
+Open the application in your browser:
 
 http://localhost:5173
 
+## Testing
 
+The following major functionalities were tested:
 
-\## Testing
+| Functionality | Result |
+|---|---|
+| Add Task | Passed |
+| Edit Task | Passed |
+| Delete Task | Passed |
+| Search Task | Passed |
+| Filter Task | Passed |
+| Dashboard Counts | Passed |
 
+## Screenshots
 
+Add screenshots of the running application here.
 
-The following functionalities were tested successfully:
+For example, save your screenshots inside `docs/screenshots/` and include them in this section.
 
+## AI Development Experience – Code0
 
+Code0 VS Code Extension was used as an AI development assistant during the project.
 
-1\. Add Task – Passed
+### Development Activities
 
-2\. Edit Task – Passed
+1. **Understanding Project Structure**
+   - Used Code0 to understand the frontend and backend folder structure.
+   - Independently checked the project files in VS Code.
 
-3\. Delete Task – Passed
+2. **Understanding Backend APIs**
+   - Used Code0 to understand the Express server, task routes and API flow.
+   - Verified the relevant route and model files.
 
-4\. Search Task – Passed
+3. **Understanding Database Integration**
+   - Used Code0 to explain how the backend connects to MongoDB using Mongoose.
+   - Checked the database connection configuration.
 
-5\. Filter Task – Passed
+4. **Understanding Application Execution**
+   - Used Code0 to understand how to run the frontend and backend separately.
+   - Independently ran the application and checked its functionality.
 
-6\. Dashboard Counts – Passed
+**Note:** Code0 was used as an assistance tool. The project functionality was tested independently, and the implementation was reviewed to understand its working.
 
+## Future Improvements
 
+- User authentication and authorization.
+- Task reminders and notifications.
+- Improved dashboard analytics.
+- Enhanced responsive mobile interface.
 
-\## Future Improvements
-
-
-
-\- User authentication and authorization.
-
-\- Task reminders and notifications.
-
-\- Improved dashboard analytics.
-
-\- Responsive mobile interface.
-
-
-
-\## Author
-
-
+## Author
 
 Vaishnavi Bodakhe
 
+## GitHub Repository
 
-
-\## Project Name
-
-
-
-TaskFlow – Smart Task Management System
-
+https://github.com/vaishnavibodakhe/TaskFlow

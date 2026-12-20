@@ -114,11 +114,26 @@ The following major functionalities were tested:
 | Filter Task | Passed |
 | Dashboard Counts | Passed |
 
+## Screenshot
 ## Screenshots
 
-Add screenshots of the running application here.
+### Dashboard
+![Dashboard](docs/screenshot/dashboard1.png)
 
-For example, save your screenshots inside `docs/screenshots/` and include them in this section.
+### Add Task
+![Add Task](docs/screenshot/add-task.png)
+
+### Task List
+![Task List](docs/screenshot/task-list.png)
+
+### Filter by Status
+![Filter by Status](docs/screenshot/filter-pending.png)
+
+### Search Tasks
+![Search Tasks](docs/screenshot/search-tasks.png)
+
+### Delete Task
+![Delete Task](docs/screenshot/delete-confirm.png)
 
 ## AI Development Experience – Code0
 
